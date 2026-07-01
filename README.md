@@ -1,4 +1,4 @@
-# CrewAI SEO Content Generator
+# Multi_Agent_Content_Generator
 
 A multi-agent AI content generation system built with CrewAI, OpenAI GPT-4o, and Streamlit. The application uses a collaborative team of AI agents to research, write, and edit SEO-optimized blog posts from a single topic input.
 
